@@ -130,7 +130,7 @@ public class LoanPane extends BorderPane {
         fieldsGrid.add(new Label("Member:"), 0, 1);
         fieldsGrid.add(memberBox, 1, 1);
 
-        Button issueButton   = new Button("Issue");
+        Button issueButton   = new Button("add Loan");
         Button returnButton  = new Button("Return selected");
         Button refreshButton = new Button("Refresh");
 
